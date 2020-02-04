@@ -7,7 +7,7 @@
     + [Load](https://github.com/ekeel/goplugin/wiki/Load)
     + [LoadFromDirectory](https://github.com/ekeel/goplugin/wiki/LoadFromDirectory)
     + [NewPlugin](https://github.com/ekeel/goplugin/wiki/NewPlugin)
-    + [Plugin.ToString](https://github.com/ekeel/goplugin/wiki/PluginToString)
+    + [Plugin.ToString](https://github.com/ekeel/goplugin/wiki/Plugin.ToString)
     + [Plugin.StartServer](#pluginstartserver)
     + [Plugin.Dial](#plugindial)
     + [Plugin.Call](#plugincall)
