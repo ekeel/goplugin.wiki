@@ -2,8 +2,8 @@
 
 *A simple RPC based framework for calling "plugins" (RPC servers).*
 
-- [goplugin](#goplugin)
-  * [Reference](#reference)
+- [goplugin](https://github.com/ekeel/goplugin/wiki/)
+  * [Reference](https://github.com/ekeel/goplugin/wiki/)
     + [Load](https://github.com/ekeel/goplugin/wiki/Load)
     + [LoadFromDirectory](https://github.com/ekeel/goplugin/wiki/LoadFromDirectory)
     + [NewPlugin](https://github.com/ekeel/goplugin/wiki/NewPlugin)
@@ -12,10 +12,10 @@
     + [Plugin.Dial](https://github.com/ekeel/goplugin/wiki/Plugin.Dial)
     + [Plugin.Call](https://github.com/ekeel/goplugin/wiki/Plugin.Call)
     + [Plugin.Invoke](https://github.com/ekeel/goplugin/wiki/Plugin.Invoke)
-  * [Load Complete Example](https://github.com/ekeel/goplugin/wiki/)
+  <!-- * [Load Complete Example](https://github.com/ekeel/goplugin/wiki/)
   * [LoadFromDirectory Complete Example](https://github.com/ekeel/goplugin/wiki/)
   * [Example Plugin](https://github.com/ekeel/goplugin/wiki/)
-    + [Plugin Example](https://github.com/ekeel/goplugin/wiki/)
+    + [Plugin Example](https://github.com/ekeel/goplugin/wiki/) -->
 
 ## Reference
 
