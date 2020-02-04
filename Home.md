@@ -8,14 +8,14 @@
     + [LoadFromDirectory](https://github.com/ekeel/goplugin/wiki/LoadFromDirectory)
     + [NewPlugin](https://github.com/ekeel/goplugin/wiki/NewPlugin)
     + [Plugin.ToString](https://github.com/ekeel/goplugin/wiki/Plugin.ToString)
-    + [Plugin.StartServer](#pluginstartserver)
-    + [Plugin.Dial](#plugindial)
-    + [Plugin.Call](#plugincall)
-    + [Plugin.Invoke](#plugininvoke)
-  * [Load Complete Example](#load-complete-example)
-  * [LoadFromDirectory Complete Example](#loadfromdirectory-complete-example)
-  * [Plugin](#plugin)
-    + [Plugin Example](#plugin-example)
+    + [Plugin.StartServer](https://github.com/ekeel/goplugin/wiki/Plugin.StartServer)
+    + [Plugin.Dial](https://github.com/ekeel/goplugin/wiki/)
+    + [Plugin.Call](https://github.com/ekeel/goplugin/wiki/)
+    + [Plugin.Invoke](https://github.com/ekeel/goplugin/wiki/)
+  * [Load Complete Example](https://github.com/ekeel/goplugin/wiki/)
+  * [LoadFromDirectory Complete Example](https://github.com/ekeel/goplugin/wiki/)
+  * [Example Plugin](https://github.com/ekeel/goplugin/wiki/)
+    + [Plugin Example](https://github.com/ekeel/goplugin/wiki/)
 
 ## Reference
 
