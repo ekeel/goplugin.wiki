@@ -12,10 +12,7 @@
     + [Plugin.Dial](https://github.com/ekeel/goplugin/wiki/Plugin.Dial)
     + [Plugin.Call](https://github.com/ekeel/goplugin/wiki/Plugin.Call)
     + [Plugin.Invoke](https://github.com/ekeel/goplugin/wiki/Plugin.Invoke)
-  <!-- * [Load Complete Example](https://github.com/ekeel/goplugin/wiki/)
-  * [LoadFromDirectory Complete Example](https://github.com/ekeel/goplugin/wiki/)
-  * [Example Plugin](https://github.com/ekeel/goplugin/wiki/)
-    + [Plugin Example](https://github.com/ekeel/goplugin/wiki/) -->
+  * [RPC Server (Executable Plugin)](https://github.com/ekeel/goplugin/wiki/RPC_Server_Executable_Plugin)
 
 ## Reference
 
